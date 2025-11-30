@@ -1,0 +1,7 @@
+patient_id,event_timestamp,description,amount
+P001,2023-10-27 10:00:00,Consultation,150.00
+P002,2023-10-27 10:30:00,X-Ray,85.50
+P003,2023-10-27 11:00:00,Lab Test,45.00
+P001,2023-10-28 09:15:00,Follow-up,100.00
+INVALID_ROW,2023-10-28,Missing Amount,
+P004,2023-10-28 14:00:00,Surgery,2500.00
